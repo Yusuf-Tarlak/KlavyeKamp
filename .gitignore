@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+sonuclar.csv
+hatali_kelimeler.json
+ayarlar.json
+*.rar
+*.zip
+extracted*/
