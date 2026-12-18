@@ -7,6 +7,7 @@ Türkçe on parmak klavye eğitmeni ve zabıt kâtibi uygulama sınavı simülat
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey)
 ![Bağımlılık](https://img.shields.io/badge/ba%C4%9F%C4%B1ml%C4%B1l%C4%B1k-yok-green)
+[![Lisans](https://img.shields.io/badge/lisans-MIT-green)](LICENSE)
 
 ![Katiplik sınavı simülasyonu](docs/02-katiplik-sinav.png)
 
@@ -92,6 +93,10 @@ python build_texts.py
 | `ayarlar.json` | Günlük hedef ayarı (otomatik oluşur) |
 
 Otomatik oluşan dosyalar yalnızca senin bilgisayarında kalır; uygulama internete bağlanmaz.
+
+## Lisans
+
+Kod [MIT](LICENSE) lisanslıdır. Sınav metinleri Adalet Bakanlığı'nın yayımladığı resmi metinlerdir ve bu lisansın kapsamında değildir.
 
 ---
 

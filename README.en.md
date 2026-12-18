@@ -7,6 +7,7 @@ A Turkish touch-typing trainer with a simulator for the court clerk (zabıt kât
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey)
 ![Dependencies](https://img.shields.io/badge/dependencies-none-green)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 ![Exam simulation](docs/02-katiplik-sinav.png)
 
@@ -80,6 +81,10 @@ The texts ship ready to use in `texts.json`. `build_texts.py` regenerates that f
 | `ayarlar.json` | Daily goal setting (created automatically) |
 
 The automatically created files stay on your computer; the app never connects to the internet.
+
+## License
+
+The code is licensed under [MIT](LICENSE). The exam texts are official texts published by the Ministry of Justice and are not covered by this license.
 
 ---
 
