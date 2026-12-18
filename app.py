@@ -129,6 +129,8 @@ def compare_words(target_words, typed_words, raw_typed, strict=True):
     for tag, i1, i2, j1, j2 in matcher.get_opcodes():
         target_len = i2 - i1
         typed_len = j2 - j1
+        # Metnin henüz yazılmamış sonu atlanan kelime sayılmaz.
+        untyped_tail = i2 == len(target_words) and j2 == len(typed_words)
         if tag == "equal":
             correct += target_len
         elif tag == "replace":
@@ -136,13 +138,16 @@ def compare_words(target_words, typed_words, raw_typed, strict=True):
             wrong += paired
             for offset in range(paired):
                 issues.append(WordIssue(target_words[i1 + offset], typed_words[j1 + offset], "hatalı yazım"))
-            for word in target_words[i1 + paired : i2]:
-                skipped += 1
-                issues.append(WordIssue(word, "", "atlandı"))
+            if not untyped_tail:
+                for word in target_words[i1 + paired : i2]:
+                    skipped += 1
+                    issues.append(WordIssue(word, "", "atlandı"))
             for word in typed_words[j1 + paired : j2]:
                 extra += 1
                 issues.append(WordIssue("", word, "fazla kelime"))
         elif tag == "delete":
+            if untyped_tail:
+                continue
             skipped += target_len
             for word in target_words[i1:i2]:
                 issues.append(WordIssue(word, "", "atlandı"))
